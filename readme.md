@@ -13,8 +13,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nhirsama&show_icons=true&count_private=true&include_all_commits=true&theme=dark&title_color=66ccff&text_color=33ccff&icon_color=33ccff">
-  <source media="(prefers-color-scheme: light)"
- srcset="https://github-readme-stats.vercel.app/api?username=nhirsama&show_icons=true&count_private=true&include_all_commits=true&theme=transparent&title_color=66ccff&text_color=33ccff&icon_color=33ccff">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=nhirsama&show_icons=true&count_private=true&include_all_commits=true&theme=transparent&title_color=66ccff&text_color=33ccff&icon_color=33ccff">
   <img alt="System Profile" src="https://github-readme-stats.vercel.app/api?username=nhirsama&show_icons=true&count_private=true&include_all_commits=true&theme=transparent&title_color=66ccff&text_color=33ccff&icon_color=33ccff">
 </picture>
 
